@@ -1,0 +1,23 @@
+# Compiled output
+target/
+
+# Environment variables & secrets (NEVER commit real secrets)
+.env
+.env.local
+application-local.yml
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

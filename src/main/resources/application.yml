@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: finflow-api
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-stacktrace: never
+    include-message: never
+    whitelabel:
+      enabled: false
+
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%X{traceId:-no-trace}] %logger{36} - %msg%n"
+
+finflow:
+  app:
+    name: FinFlow Payment Processing System
+    version: 0.1.0-SNAPSHOT
+    environment: ${SPRING_PROFILES_ACTIVE:dev}

@@ -1,0 +1,8 @@
+logging:
+  level:
+    root: WARN
+    com.finflow: INFO
+
+finflow:
+  app:
+    environment: test
